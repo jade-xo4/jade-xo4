@@ -1,0 +1,38 @@
+### Hi, jade-xo4 here. 👋
+
+Turns one-off scripts into something the team can run — one commit at a time.
+Based in Rotterdam.
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <ul>
+        <li>🍃 Tinkering with side projects on weekends</li>
+        <li>🔭 Open to collaborating on open-source projects</li>
+        <li>🧷 Reading source code more than blog posts</li>
+        <li>🎲 Happy to pair on developer tools</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Cloud%20Run-34d399?style=for-the-badge" alt="Cloud Run" />
+        <img src="https://img.shields.io/badge/BigQuery-e879f9?style=for-the-badge" alt="BigQuery" />
+        <img src="https://img.shields.io/badge/GCP-8b5cf6?style=for-the-badge" alt="GCP" />
+      </p>
+    </td>
+    <td width="45%" valign="top">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jade-xo4&theme=github_dark" alt="Profile details" />
+      <img src="https://github-readme-stats.vercel.app/api?username=jade-xo4&show_icons=true&theme=shades-of-purple&hide_border=true" alt="GitHub stats" />
+    </td>
+  </tr>
+</table>
+
+**Currently**
+- 🧱 filling in test coverage
+- 📮 answering the easy issues first
+- 🌊 keeping the diff small
+
+<p align="left">
+  <img src="https://img.shields.io/github/followers/jade-xo4?label=Followers&style=for-the-badge&color=3a86ff" alt="followers" />
+  <a href="https://github.com/jade-xo4"><img src="https://img.shields.io/badge/GitHub-jade--xo4-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<sub>Most of this is scratch work. Use it if it saves you an hour.</sub>
